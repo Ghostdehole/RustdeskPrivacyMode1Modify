@@ -59,9 +59,11 @@ rustdesk/src/privacy_mode/win_input.rs
 
 操作：
 
-- 将RustDeskTempTopMostWindow仓库地址与 commit hash 指向你 fork 的遮挡窗口仓库  
-  **或** 移除固定 commit hash
-
+- 只需要修改46行git clone https://github.com/rustdesk-org/RustDeskTempTopMostWindow RustDeskTempTopMostWindow
+- 改成你fork的RustDeskTempTopMostWindow仓库地址
+- 和51行cd RustDeskTempTopMostWindow && git checkout 53b548a5398624f7149a382000397993542ad796
+- 从 &&开始删掉后面的
+- 提交修改
 ---
 
 完成后重新构建即可生效。
